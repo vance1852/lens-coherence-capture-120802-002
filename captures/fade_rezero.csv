@@ -6,7 +6,7 @@ tick,tag,value,event,source,ident
 3,3,99,adc,1,0
 4,0,700,adc,0,0
 4,1,155,adc,0,0
-7,5,0,cal,1,0
+7,5,1,cal,1,0
 8,0,669,adc,0,0
 8,1,320,adc,0,0
 8,2,754,adc,1,0
@@ -382,7 +382,7 @@ tick,tag,value,event,source,ident
 408,1,-74,adc,0,0
 408,2,3,adc,1,0
 408,3,-76,adc,1,0
-411,5,0,cal,0,1
+411,5,40,cal,0,1
 412,0,-722,adc,0,0
 412,1,93,adc,0,0
 413,2,19,adc,1,0
@@ -441,7 +441,7 @@ tick,tag,value,event,source,ident
 468,4,20,prepare,4,0
 472,0,700,adc,0,0
 472,1,-151,adc,0,0
-472,5,0,cal,1,1
+472,5,51,cal,1,1
 473,2,279,adc,1,0
 473,3,745,adc,1,0
 476,0,665,adc,0,0

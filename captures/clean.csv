@@ -6,7 +6,7 @@ tick,tag,value,event,source,ident
 3,3,91,adc,1,0
 4,0,720,adc,0,0
 4,1,155,adc,0,0
-7,5,0,cal,1,0
+7,5,1,cal,1,0
 8,0,656,adc,0,0
 8,1,310,adc,0,0
 8,2,767,adc,1,0
